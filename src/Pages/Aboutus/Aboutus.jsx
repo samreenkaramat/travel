@@ -10,18 +10,18 @@ import Slideshow from '../Slideshow/Slideshow';
 const Aboutus = () => {
   return (
     <div>
-    <div className="main">
+      <div className="main">
         <img src={home1} alt="Travel Header" className="image" />
-          <div className="logo">Hepta</div>
-          <div className="text">
-            <h1>About Us</h1>
-            <h4>A free template by Colorlib. Download and share!</h4>
-          </div>
+        <div className="logo">Hepta</div>
+        <div className="text">
+          <h1>About Us</h1>
+          <h4>A free template by Colorlib. Download and share!</h4>
         </div>
-
-      <div className="welcome-section">
-        <img src={home} alt="Welcome" className="welcome-img" />
-        <div className="welcome-text">
+      </div>
+      
+      <div className="main1">
+        <img src={home} alt="Welcome" className="image1" />
+        <div className="heading">
           <h2>Welcome Travel & Tours</h2>
           <p>
             Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
@@ -33,6 +33,7 @@ const Aboutus = () => {
           <button>Learn More</button>
         </div>
       </div>
+
       <div className="hotel-gallery">
         <h1>Hotel Gallery</h1>
         <p>
@@ -45,36 +46,55 @@ const Aboutus = () => {
         </div>
       </div>
 
-      
       <div className="team-section">
-  <h1>Team</h1>
-  <p>
-    Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,<br />
-    there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the<br />
-    Semantics, a large language ocean.
-  </p>
+        <h1>Team</h1>
+        <p>
+          Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,<br />
+          there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the<br />
+          Semantics, a large language ocean.
+        </p>
 
-  <div className="team-images">
-    <div className="team-member">
-      <img src={john} alt="John" />
-      <p>CEO, Co-Founder</p>
-      <h4>Vince Richardson</h4>
-    </div>
+        <div className="team-images">
+          <div className="team-member">
+            <img src={john} alt="John" />
+            <p>CEO, Co-Founder</p>
+            <h4>Vince Richardson</h4>
+          </div>
 
-    <div className="team-member">
-      <img src={slater} alt="Slater" />
-      <p>Marketer, Co-Founder</p>
-      <h4>Jeff Stark</h4>
-    </div>
+          <div className="team-member">
+            <img src={slater} alt="Slater" />
+            <p>Marketer, Co-Founder</p>
+            <h4>Jeff Stark</h4>
+          </div>
 
-    <div className="team-member">
-      <img src={claregupta} alt="Clare Gupta" />
-      <p>CTO, Co-Founder</p>
-      <h4>Jean Love</h4>
+          <div className="team-member">
+            <img src={claregupta} alt="Clare Gupta" />
+            <p>CTO, Co-Founder</p>
+            <h4>Jean Love</h4>
+          </div>
+          <br></br>
+        </div>
+        <div className="team-images">
+          <div className="team-member">
+            <img src={john} alt="John" />
+            <p>CEO, Co-Founder</p>
+            <h4>Vince Richardson</h4>
+          </div>
+
+          <div className="team-member">
+            <img src={slater} alt="Slater" />
+            <p>Marketer, Co-Founder</p>
+            <h4>Jeff Stark</h4>
+          </div>
+
+          <div className="team-member">
+            <img src={claregupta} alt="Clare Gupta" />
+            <p>CTO, Co-Founder</p>
+            <h4>Jean Love</h4>
+          </div>
+        </div>
+      </div>
     </div>
-  </div>
-</div>
-</div>
   );
 };
 

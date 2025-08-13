@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import './Menu.css';
 import { Link } from 'react-router-dom';
+
 const Menu = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -17,18 +18,18 @@ const Menu = () => {
       )}
 
       {menuOpen && (
-        <div className="sidebar">
+        <div className="full-screen-menu">
           <button className="close-btn" onClick={toggleMenu}>
             &times;
           </button>
-          <ul>
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/Aboutus">About Us</Link></li>
-            <li><Link to="/Hotels">Hotels</Link></li>
-            <li><Link to="/Contact">Contact</Link></li>
-            <li><Link to="/Gallery">Gallery</Link></li>
-            <li><Link to="/News">News</Link></li>
-          </ul>
+          <nav>
+            <Link to="/" onClick={toggleMenu}>Home</Link>
+            <Link to="/Hotels" onClick={toggleMenu}>Hotels</Link>
+            <Link to="/Aboutus" onClick={toggleMenu}>About Us</Link>
+            <Link to="/Gallery" onClick={toggleMenu}>Gallery</Link>
+            <Link to="/News" onClick={toggleMenu}>News</Link>
+            <Link to="/Contact" onClick={toggleMenu}>Contact</Link>
+          </nav>
         </div>
       )}
     </div>

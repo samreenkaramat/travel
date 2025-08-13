@@ -23,8 +23,9 @@ const Hotels = () => {
 
       <Foods />
 
+      {/* Family Room - image left, text right */}
       <div className='home'>
-        <img src={home} alt="home" className="home-img" />
+        <img src={home} alt="family room" className="home-img" />
         <div className="home-text">
           <h1>Family Room</h1>
           <p>
@@ -37,8 +38,10 @@ const Hotels = () => {
           <button> Learn More</button>
         </div>
       </div>
-      <div className='home'>
-        <img src={home1} alt="home1" className="home-img" />
+
+      {/* Presidential Room - image right, text left */}
+      <div className='home reverse'>
+        <img src={home1} alt="presidential room" className="home-img" />
         <div className="home-text">
           <h1>Presidential Room</h1>
           <p>
@@ -51,21 +54,37 @@ const Hotels = () => {
           <button> Learn More</button>
         </div>
       </div>
+
       <div className='hotelgallery'>
-      <h1>Hotel Gallery</h1>
-      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. In dolor, iusto doloremque quo odio <br></br> repudiandae sunt eveniet? Enim facilis laborum voluptate id porro, culpa maiores quis,<br></br> blanditiis laboriosam alias. Sed.</p>
-        <Slideshow/>
+        <h1>Hotel Gallery</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. In dolor, iusto doloremque quo odio <br /> 
+           repudiandae sunt eveniet? Enim facilis laborum voluptate id porro, culpa maiores quis,<br />
+           blanditiis laboriosam alias. Sed.</p>
+        <Slideshow />
       </div>
-       <div className='hotelgallery'>
-      <h1>More Hotel Features</h1>
-      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. In dolor, iusto doloremque quo odio <br></br> repudiandae sunt eveniet? Enim facilis laborum voluptate id porro, culpa maiores quis,<br></br> blanditiis laboriosam alias. Sed.</p>
+
+      <div className='hotelgallery'>
+        <h1>More Hotel Features</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. In dolor, iusto doloremque quo odio <br />
+           repudiandae sunt eveniet? Enim facilis laborum voluptate id porro, culpa maiores quis,<br />
+           blanditiis laboriosam alias. Sed.</p>
       </div>
-      <div className='display1'>
-        <img src={food} alt='food'/>
-        <img src={resort} alt='food'/>
-        <img src={hotelroom} alt='food'/>
+
+      <div className="display1">
+        <div className="item">
+          <img src={food} alt="food" />
+          <p><b>Five Reasons to Stay at<br /> Villa Resort</b></p>
+        </div>
+        <div className="item">
+          <img src={resort} alt="resort" />
+          <p><b>Five Reasons to Stay at <br />Villa Resort</b></p>
+        </div>
+        <div className="item">
+          <img src={hotelroom} alt="hotelroom" />
+          <p><b>Five Reasons to Stay at<br /> Villa Resort</b></p>
+        </div>
       </div>
-    </div> 
+    </div>
   );
 };
 

@@ -11,12 +11,14 @@ const Gallery = () => {
     <div>
       <div className='main'>
         <img src={home1} alt="gallery" />
+        <div className='overlay'></div>
         <div className='logo'>Hepta</div>
         <div className='text'>
           <h1>Gallery</h1>
           <p>A free template by Colorlib. Download and share!</p>
         </div>
       </div>
+
       <div className='gallery-section'>
         <div className='gallery-row'>
           <img src={food} alt="food" />

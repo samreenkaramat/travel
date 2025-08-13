@@ -42,7 +42,6 @@ const Contact = () => {
             name="name"
             value={formData.name}
             onChange={handleChange}
-            placeholder="Enter your name"
             required
           />
 
@@ -52,7 +51,6 @@ const Contact = () => {
             name="phone"
             value={formData.phone}
             onChange={handleChange}
-            placeholder="Enter your phone number"
             required
           />
           <br></br>
@@ -62,7 +60,6 @@ const Contact = () => {
             name="email"
             value={formData.email}
             onChange={handleChange}
-            placeholder="Enter your email"
             required
           />
           <br></br>
@@ -72,7 +69,6 @@ const Contact = () => {
             name="message"
             value={formData.message}
             onChange={handleChange}
-            placeholder="Write your message..."
             rows="4"
             required
           ></textarea>
